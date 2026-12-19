@@ -1,0 +1,79 @@
+<materialset>
+	<material name="CENTRO" shader="Basic_CNSR">
+        <vector name="Shininess" x="0.3" y="0.2" z="0" w="0" />
+        <vector name="SpecularColor" x="0.1" y="0.1" z="0.1" w="0" /> 
+		<sampler name="DiffuseMap" path="./tex_bm_01.dds" srgb="1" minfilter="anisotropic" magfilter="linear" mipfilter="linear" uaddr="wrap" vaddr="wrap" waddr="wrap" maxaniso="2" />
+        <sampler name="NormalMap" path="./demo_circleflag_nrm.dds" srgb="0" minfilter="anisotropic" magfilter="linear" mipfilter="linear" uaddr="wrap" vaddr="wrap" waddr="wrap" maxaniso="2" />
+        <sampler name="SpecularMap" path="./demo_circleflag_spm.dds" srgb="0" minfilter="anisotropic" magfilter="linear" mipfilter="linear" uaddr="wrap" vaddr="wrap" waddr="wrap" maxaniso="2" />
+        <sampler name="RoughnessMap" path="./demo_circleflag_rgm.dds" srgb="0" minfilter="anisotropic" magfilter="linear" mipfilter="linear" uaddr="wrap" vaddr="wrap" waddr="wrap" maxaniso="2" />
+		<state name="alpharef" value="0" />
+		<state name="blendmode" value="0" />
+		<state name="alphablend" value="0" />
+		<state name="alphatest" value="0" />
+		<state name="twosided" value="0" />
+		<state name="ztest" value="1" />
+		<state name="zwrite" value="1" />
+	</material>
+	<material name="BUNDES" shader="Basic_CNSR">
+        <vector name="Shininess" x="0.5" y="0.3" z="0" w="0" />
+        <vector name="SpecularColor" x="0.1" y="0.1" z="0.1" w="0" /> 
+		<sampler name="DiffuseMap" path="./tex_bm_01.dds" srgb="1" minfilter="anisotropic" magfilter="linear" mipfilter="linear" uaddr="wrap" vaddr="wrap" waddr="wrap" maxaniso="2" />
+		<state name="alpharef" value="0" />
+		<state name="blendmode" value="0" />
+		<state name="alphablend" value="0" />
+		<state name="alphatest" value="0" />
+		<state name="twosided" value="0" />
+		<state name="ztest" value="1" />
+		<state name="zwrite" value="1" />
+	</material>
+	<material name="CUERDAS" shader="Basic_CNSR">
+        <vector name="Shininess" x="0.4" y="0.2" z="0" w="0" />
+        <vector name="SpecularColor" x="0.1" y="0.1" z="0.1" w="0" /> 
+		<sampler name="DiffuseMap" path="./tex_bm_02.dds" srgb="1" minfilter="anisotropic" magfilter="linear" mipfilter="linear" uaddr="wrap" vaddr="wrap" waddr="wrap" maxaniso="2" />
+		<state name="alpharef" value="0" />
+		<state name="blendmode" value="0" />
+		<state name="alphablend" value="0" />
+		<state name="alphatest" value="0" />
+		<state name="twosided" value="0" />
+		<state name="ztest" value="1" />
+		<state name="zwrite" value="1" />
+	</material>
+	<material name="AYUDANTES" shader="Basic_CNSR">
+		<vector name="EnvParam" x="1" y="0" z="0" w="0" />
+		<sampler name="DiffuseMap" path="./tex_bm_03.dds" srgb="1" minfilter="anisotropic" magfilter="linear" mipfilter="linear" uaddr="wrap" vaddr="wrap" waddr="wrap" maxaniso="2" />
+        <sampler name="NormalMap" path="./staff_fb00aACL_nrm.dds" srgb="0" minfilter="anisotropic" magfilter="linear" mipfilter="linear" uaddr="wrap" vaddr="wrap" waddr="wrap" maxaniso="2" />
+        <sampler name="SpecularMap" path="./staff_fb00aACL_spe.dds" srgb="0" minfilter="anisotropic" magfilter="linear" mipfilter="linear" uaddr="wrap" vaddr="wrap" waddr="wrap" maxaniso="2" />
+        <sampler name="RoughnessMap" path="./staff_fb00aACL_rgm.dds" srgb="0" minfilter="anisotropic" magfilter="linear" mipfilter="linear" uaddr="wrap" vaddr="wrap" waddr="wrap" maxaniso="2" />
+		<state name="alpharef" value="0" />
+		<state name="blendmode" value="0" />
+		<state name="alphablend" value="0" />
+		<state name="alphatest" value="0" />
+		<state name="twosided" value="0" />
+		<state name="ztest" value="1" />
+		<state name="zwrite" value="1" />
+	</material>
+	<material name="symbol_away_ab" shader="Basic_C">
+        <vector name="Shininess" x="0.1" y="0" z="0" w="0" />
+        <vector name="SpecularColor" x="0" y="0" z="0" w="0" />
+        <sampler name="DiffuseMap" path="%SYS_ZERO" srgb="1" minfilter="anisotropic" magfilter="linear" mipfilter="linear" uaddr="wrap" vaddr="wrap" waddr="wrap" maxaniso="2" />
+        <state name="alpharef" value="0" />
+        <state name="blendmode" value="0" />
+        <state name="alphablend" value="1" />
+        <state name="alphatest" value="0" />
+        <state name="twosided" value="0" />
+        <state name="ztest" value="1" />
+        <state name="zwrite" value="1" />
+	</material>
+    <material name="symbol_home_ab" shader="Basic_C">
+        <vector name="Shininess" x="0.1" y="0" z="0" w="0" />
+        <vector name="SpecularColor" x="0" y="0" z="0" w="0" />
+        <sampler name="DiffuseMap" path="%SYS_ZERO" srgb="1" minfilter="anisotropic" magfilter="linear" mipfilter="linear" uaddr="wrap" vaddr="wrap" waddr="wrap" maxaniso="2" />
+        <state name="alpharef" value="0" />
+        <state name="blendmode" value="0" />
+        <state name="alphablend" value="1" />
+        <state name="alphatest" value="0" />
+        <state name="twosided" value="0" />
+        <state name="ztest" value="1" />
+        <state name="zwrite" value="1" />
+	</material>
+</materialset>
