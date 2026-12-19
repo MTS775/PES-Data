@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+	<model material="./jels_all_style.mtl" path="./jels_all_style.model"/>
+</config>

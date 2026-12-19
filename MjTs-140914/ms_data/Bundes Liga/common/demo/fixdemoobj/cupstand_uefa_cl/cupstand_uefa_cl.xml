@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+	<model material="./cupstand_jels.mtl" path="./cupstand_jels.model"/>
+</config>
