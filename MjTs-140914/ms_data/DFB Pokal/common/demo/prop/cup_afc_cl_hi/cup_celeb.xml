@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+	<model material="./cup_intclub_hi.mtl" path="./cup_celeb.model"/>
+	<skeleton path="./cup_intclub_hi.skl"/>
+</config>

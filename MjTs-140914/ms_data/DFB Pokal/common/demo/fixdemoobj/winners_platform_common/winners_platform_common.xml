@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+	<model material="./winners_platform_common.mtl" path="./winners_platform_common.model"/>
+</config>

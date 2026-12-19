@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+	<model material="./circleflag_afc_cl_01.mtl" path="./circleflag_afc_cl_01.model"/>
+	<skeleton path="./circleflag_afc_cl_01.skl"/>
+</config>
