@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+	<model material="./Timcup_hi.mtl" path="./cup_celeb.model"/>
+	<skeleton path="./Timcup_hi.skl"/>
+</config>
