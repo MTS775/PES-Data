@@ -1,0 +1,61 @@
+﻿#Encoding must [UTF-8]
+
+#Multi-Switcher v6.0 anthem map for home team.
+
+#add other song for anthem, format anthem must mp3 files.
+#format(home_team, filename, stadium_id, anthem volume, anthem start_time, play anthem league, #Comment)
+#anthem league info(use "yes" to play anthem from global or league, use "no" to disable anthem league, but not for team not have anthem)
+#anthem league for team not have anthem team(the anthem league or global autommatically assign if home team not have anthem team)
+#play anthem global automatically in Exhibition match and play anthem league in ML-BAL or League)
+#assign your anthem in "map_competitions.txt", if you want to play anthem league and anthem team together use value "yes" in row "play anthem league"
+#if you want to disable anthem use character symbol "#" in first row "home_team".
+#if home team not have stadium, you can assign the team with global stadium, use value "-1" in row "stadium_id"
+#if value "no" in row "play anthem league" the anthem league or anthem global is not assign automatically, but anthem team assign automatically. 
+#write filename without extension(EX: "directory name\man_utd" = this is true, "directory name\man_utd.mp3" = this is not true)
+#start anthem based on millisecond (1000 millisecond = 1 Second)
+
+
+#Premier League
+100, Premier League\man_utd, 007, 20, 5000, no,					#Manchester United
+102, Premier League\chelsea, -1, 30, 9000, no,					#Chelsea
+179, Premier League\Tottenham_Hotspur, 044, 15, 3000, no,			#Tottenham Hotspur
+101, Premier League\arsenal, 024, 15, 3000, no,					#Arsenal
+103, Premier League\YWNA_Liverpool, 004, 30, 9000, no,				#Liverpool
+173, Premier League\man_city, 043, 30, 9000, no,				#Manchester City
+399, Premier League\WBA, 101, 30, 9000, no,					#WBA
+
+#Ligue 1
+114, Ligue 1\Hymne_PSG, 045, 10, 4000, no,					#PSG
+
+#Laliga
+109, Laliga\madrid, 034, 30, 2000, no,						#Madrid
+172, Laliga\Atletico_de_Madrid, 056, 19, 2000, no,				#Atletico de Madrid
+
+#Serie A
+120, Serie A\juve, 022, 40, 2000, no,						#Juventus
+121, Serie A\milan, 030, 40, 2000, no,						#AC Milan
+119, Serie A\Pazza_Inter_hamalla, 001, 30, 5000, no,				#Inter Milano
+125, Serie A\As_Roma, 030, 20, 9000, no,					#AS Roma  
+
+#Bundesliga
+126, Bundesliga\dortmund, 051, 25, 20000, no,					#Borussia Dorthmund
+127, Bundesliga\bayern_munchen, 011, 30, 2000, no,				#Bayern Munchen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

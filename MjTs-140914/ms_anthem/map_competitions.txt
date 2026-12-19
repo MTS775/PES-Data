@@ -1,0 +1,35 @@
+﻿#Encoding must [UTF-8]
+
+#Multi-Switcher v6.0 anthem map for home competition.
+
+#add other song for anthem, format anthem must mp3 files.
+#map for competitions and global for exhibitions, if home team not have anthem from map_teams, the anthem competitions automatically assign.
+#for global anthem use "tournament_id = 0"
+#format(Tournamen id, filename, anthem volume, anthem start_time, #Comment)
+#write filename without extension(EX: "39_premier_league" = this is true, "39_premier_league.mp3" = this is not true, this is support use directory like "map_teams")
+#start anthem based on millisecond (1000 millisecond = 1 Second)
+
+0, 0_global_fifa_anthem, 50, 100,	#Global > Play anthem Global in Exhibition.
+39, 39_premier_league, 30, 100,		#Premier League
+72, 72_bundesliga, 50, 100,		#Bundesliga
+43, 43_laliga, 40, 100,			#Laliga
+83, 43_laliga, 40, 100,			#Laliga
+51, 51_ligue_1, 40, 100,		#Ligue 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+	<model material="./tunnelarch_afc_cl.mtl" path="./tunnelarch_afc_cl.model"/>
+</config>
